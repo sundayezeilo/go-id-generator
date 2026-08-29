@@ -4,7 +4,7 @@ import (
 	"math"
 	"testing"
 
-	"github.com/ezeilo-su/go-id-generator/idgen"
+	"github.com/sundayezeilo/go-id-generator/idgen"
 )
 
 func BenchmarkGenerator_NextID(b *testing.B) {

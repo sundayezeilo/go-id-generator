@@ -1,3 +1,3 @@
-module github.com/ezeilo-su/go-id-generator
+module github.com/sundayezeilo/go-id-generator
 
 go 1.23

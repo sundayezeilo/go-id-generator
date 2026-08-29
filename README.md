@@ -15,7 +15,7 @@ for why the API looks the way it does.
 ## Install
 
 ```
-go get github.com/ezeilo-su/go-id-generator
+go get github.com/sundayezeilo/go-id-generator
 ```
 
 Requires Go 1.23+ (for `iter.Seq` / `iter.Pull`).
@@ -67,7 +67,7 @@ See [`example/main.go`](example/main.go) for a runnable version of both.
 | `WithEnd(int)` | Inclusive upper bound. No ID ever exceeds this. Default `math.MaxInt`. |
 | `ErrExhausted` | Sentinel returned once a `Generator`'s range is fully consumed. |
 
-Full godoc: `go doc github.com/ezeilo-su/go-id-generator/idgen`.
+Full godoc: `go doc github.com/sundayezeilo/go-id-generator/idgen`.
 
 ## Concurrency & thread safety
 

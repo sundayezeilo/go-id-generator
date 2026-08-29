@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"log"
 
-	"github.com/ezeilo-su/go-id-generator/idgen"
+	"github.com/sundayezeilo/go-id-generator/idgen"
 )
 
 func main() {
